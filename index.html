@@ -106,12 +106,12 @@ main {
 .dashboard {
     width: 100%;
     height: calc(100vh - 100px);
-    min-height: 540px;
+    min-height: 650px;
     display: grid;
-    /* Wider center camera, with taller top modules and compact bottom modules */
-    grid-template-columns: 1.08fr 2.35fr 1.08fr;
-    grid-template-rows: 1.75fr 0.62fr;
-    gap: 8px;
+    /* Dominant camera column; tall side modules; short bottom summary modules */
+    grid-template-columns: 1fr 2.65fr 1fr;
+    grid-template-rows: minmax(0, 2.25fr) minmax(145px, 0.58fr);
+    gap: 9px;
 }
 
 /* GENERAL PANELS */
@@ -157,6 +157,7 @@ main {
     display: flex;
     flex-direction: column;
     min-height: 0;
+    padding: 12px;
 }
 
 .right-top {
@@ -167,17 +168,19 @@ main {
 .left-bottom {
     grid-column: 1;
     grid-row: 2;
+    padding: 6px 8px;
 }
 
 .total-panel {
     grid-column: 2;
     grid-row: 2;
-    padding: 7px 9px;
+    padding: 5px 9px;
 }
 
 .right-bottom {
     grid-column: 3;
     grid-row: 2;
+    padding: 6px 8px;
 }
 
 /* CAMERA MODULE */
@@ -345,9 +348,9 @@ button:disabled {
 .total-content {
     height: calc(100% - 22px);
     display: grid;
-    grid-template-columns: .55fr 1.45fr;
+    grid-template-columns: .42fr 1.58fr;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     min-height: 0;
 }
 
@@ -476,9 +479,9 @@ footer {
 
     .dashboard {
         height: auto;
-        min-height: 900px;
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 390px 225px 190px;
+        min-height: 980px;
+        grid-template-columns: 0.9fr 1.35fr;
+        grid-template-rows: 480px 185px 150px;
     }
 
     .left-top {
@@ -701,13 +704,18 @@ footer {
 
     .dashboard {
         height: calc(100vh - 85px);
-        min-height: 480px;
-        grid-template-rows: 1.25fr .85fr;
-        gap: 6px;
+        min-height: 600px;
+        grid-template-columns: 1fr 2.65fr 1fr;
+        grid-template-rows: minmax(0, 2.1fr) minmax(135px, 0.6fr);
+        gap: 7px;
     }
 
     .panel {
         padding: 7px;
+    }
+
+    .camera-panel {
+        padding: 9px;
     }
 
     .panel-title {
