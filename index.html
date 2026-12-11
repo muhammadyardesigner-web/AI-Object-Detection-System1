@@ -108,8 +108,9 @@ main {
     height: calc(100vh - 100px);
     min-height: 540px;
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    grid-template-rows: 1.35fr 0.85fr;
+    /* Wider center camera, with taller top modules and compact bottom modules */
+    grid-template-columns: 1.08fr 2.35fr 1.08fr;
+    grid-template-rows: 1.75fr 0.62fr;
     gap: 8px;
 }
 
@@ -155,6 +156,7 @@ main {
     grid-row: 1;
     display: flex;
     flex-direction: column;
+    min-height: 0;
 }
 
 .right-top {
@@ -170,6 +172,7 @@ main {
 .total-panel {
     grid-column: 2;
     grid-row: 2;
+    padding: 7px 9px;
 }
 
 .right-bottom {
@@ -340,11 +343,11 @@ button:disabled {
 /* TOTAL OBJECTS */
 
 .total-content {
-    height: calc(100% - 25px);
+    height: calc(100% - 22px);
     display: grid;
-    grid-template-columns: .65fr 1.35fr;
+    grid-template-columns: .55fr 1.45fr;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     min-height: 0;
 }
 
@@ -475,7 +478,7 @@ footer {
         height: auto;
         min-height: 900px;
         grid-template-columns: 1fr 1fr;
-        grid-template-rows: 360px 260px 260px;
+        grid-template-rows: 390px 225px 190px;
     }
 
     .left-top {
@@ -566,29 +569,33 @@ footer {
 
     .camera-panel {
         order: 1;
-        min-height: 350px;
+        min-height: 430px;
     }
 
     .left-top {
         order: 2;
+        min-height: 220px;
     }
 
     .right-top {
         order: 3;
+        min-height: 220px;
     }
 
     .left-bottom {
         order: 4;
+        min-height: 155px;
     }
 
     .right-bottom {
         order: 5;
         display: block;
+        min-height: 155px;
     }
 
     .total-panel {
         order: 6;
-        min-height: 160px;
+        min-height: 125px;
     }
 
     .camera {
